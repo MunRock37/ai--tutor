@@ -1,0 +1,7 @@
+Sir Isaac Newton formulated three general laws of motion that describe the relationship between a body and the forces acting upon it, and its motion in response to those forces.
+
+First Law: An object remains in a state of rest or uniform motion in a straight line unless acted upon by an external, unbalanced force. For example, a book resting on a table will not move until someone pushes it.
+
+Second Law: The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass (F=ma).
+
+Third Law: For every action, there is an equal and opposite reaction. When you push against a wall, the wall pushes back with an equal amount of force.

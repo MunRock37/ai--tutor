@@ -1,0 +1,5 @@
+Algebra is a branch of mathematics dealing with symbols and the rules for manipulating those symbols. In elementary algebra, those symbols (today written as Latin and Greek letters) represent quantities without fixed values, known as variables.
+
+An equation is a mathematical statement asserting that two expressions are equal, usually separated by an equals sign (=). The goal of algebra is often to solve equations to find the unknown value of a variable. For example, in the equation x + 3 = 7, the variable x must be 4.
+
+The quadratic formula is a fundamental algebraic tool used to solve quadratic equations of the form ax^2 + bx + c = 0. The formula allows you to find all possible values of x that satisfy the equation, which often represent physical phenomena like the trajectory of a projectile.

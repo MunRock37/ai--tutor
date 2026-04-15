@@ -1,0 +1,5 @@
+Cells are the basic structural, functional, and biological units of all known organisms. A cell is the smallest unit of life. Cells consist of cytoplasm enclosed within a membrane, which contains many biomolecules such as proteins and nucleic acids.
+
+Eukaryotic cells are complex and contain membrane-bound organelles, such as the nucleus, which houses the cell's DNA, and the mitochondria, which generate most of the cell's supply of ATP used as a source of chemical energy. Plant cells differ from animal cells by having a rigid cell wall and chloroplasts for photosynthesis.
+
+Cell division is the process by which a parent cell divides into two or more daughter cells. Mitosis is a part of the cell cycle in which replicated chromosomes are separated into two new nuclei. This is essential for growth, development, and tissue repair in multicellular organisms.
